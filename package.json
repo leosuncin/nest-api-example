@@ -67,7 +67,7 @@
     "@nestjs/cli": "10.4.9",
     "@nestjs/schematics": "10.2.3",
     "@nestjs/testing": "10.4.22",
-    "@tsconfig/node24": "^24.0.0",
+    "@tsconfig/node26": "^26.0.0",
     "@types/bcryptjs": "3.0.0",
     "@types/cookie-parser": "1.4.10",
     "@types/express": "5.0.6",
